@@ -8,8 +8,8 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 flex items-center justify-between">
         {/* Logo */}
         <div className="flex items-center">
-          <img src="/codexa-logo.png" alt="Codexa Logo" className="w-10 h-10" />
-          <span className="ml-2 text-2xl font-extrabold text-gray-800">Codexa</span>
+          <img src="/logo-CodeXa-Horizontal.png" alt="Logo CodeXa" className="w-25 h-12" />
+          {/* <span className="ml-2 text-2xl font-extrabold text-gray-800">Codexa</span> */}
         </div>
 
         {/* Links */}
